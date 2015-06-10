@@ -49,7 +49,7 @@ cmd-tools的结构很简单，考虑到更广泛的使用场景，所以会支�
         }
     }
   ```
-1. spring的配置文件片段
+1. spring的配置文件片段，服务端默认监听13400端口，可以注入一个NetConfig配置来修改网络的默认配置
   
   ```
 <bean id="callback" class="com.xxx.xxx">
